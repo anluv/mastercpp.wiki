@@ -12,6 +12,12 @@
 6. constexpr, constinit, consteval
 7. auto type deductions
 8. Memory management
-9. 
+9. Exception handling
+10. Namespaces
+11. Data structures
+12. Algorithms
+13. Smart pointers
+14. Iterators
+15.
 
 
