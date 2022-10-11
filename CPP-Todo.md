@@ -20,5 +20,6 @@
 14. Iterators
 15. Lambdas
 16. I/ O Streams
+17. Ranges and views
 
 
