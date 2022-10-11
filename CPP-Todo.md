@@ -18,6 +18,6 @@
 12. Algorithms
 13. Smart pointers
 14. Iterators
-15.
+15. Lambdas
 
 
