@@ -1,6 +1,6 @@
 # TODO
 1. References
-   * lvalue, rvalue, prvalue
+   * lvalue, rvalue
    * Universal
    * Forward
 2. Move semantics
@@ -25,5 +25,7 @@
 16. I/ O Streams
 17. Ranges and views
 18. Type Deduction
+19. Value Categories
+    * lvalue, rvalue, prvalue, glvalue, xvalue
 
 
